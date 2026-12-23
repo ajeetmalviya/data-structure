@@ -1,5 +1,6 @@
 ﻿namespace TwoPointers;
 
+//424
 public abstract class LongestRepeatingCharacterReplacement {
     public static int CharacterReplacement(string s, int k)
     {
@@ -9,7 +10,7 @@ public abstract class LongestRepeatingCharacterReplacement {
         for (int right = 0; right < s.Length; right++)
         {
             var ch = s[right];
-            // dict[ch] = dict.GetValueOrDefault(ch) + 1; or below line
+            // dict[ch] = dict.GetValueOrDefault(ch) + 1; or below if condition
             
             if (!dict.TryAdd(ch, 1))
             {
