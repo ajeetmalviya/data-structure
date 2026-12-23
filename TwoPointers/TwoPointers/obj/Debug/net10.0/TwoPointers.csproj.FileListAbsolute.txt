@@ -12,3 +12,4 @@ C:\Users\AKM096\data-structure\TwoPointers\TwoPointers\obj\Debug\net10.0\refint\
 C:\Users\AKM096\data-structure\TwoPointers\TwoPointers\obj\Debug\net10.0\TwoPointers.pdb
 C:\Users\AKM096\data-structure\TwoPointers\TwoPointers\obj\Debug\net10.0\TwoPointers.genruntimeconfig.cache
 C:\Users\AKM096\data-structure\TwoPointers\TwoPointers\obj\Debug\net10.0\ref\TwoPointers.dll
+C:\Users\AKM096\data-structure\TwoPointers\TwoPointers\obj\Debug\net10.0\TwoPointers.sourcelink.json

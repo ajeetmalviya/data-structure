@@ -1,6 +1,6 @@
 ﻿namespace TwoPointers;
 
-public class LengthOfLongestSubstringClass
+public abstract class LengthOfLongestSubstringClass
 {
     //abcabcbb
     //abc, bca, cba
