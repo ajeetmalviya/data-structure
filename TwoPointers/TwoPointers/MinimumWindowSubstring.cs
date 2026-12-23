@@ -41,7 +41,7 @@ public abstract class MinimumWindowSubstring
         return minLen == int.MaxValue ? "" : s.Substring(startIndex, minLen);
     }
 
-    private bool IsValid(
+    private static bool IsValid(
         Dictionary<char, int> requiredFreq,
         Dictionary<char, int> windowFreq)
     {
